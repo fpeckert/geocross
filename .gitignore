@@ -1,0 +1,7 @@
+__pycache__/
+*.egg-info/
+build/
+.DS_Store
+example/output/
+/crosswalk.csv
+/crosswalks.csv

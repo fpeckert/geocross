@@ -1,0 +1,8 @@
+# Tested on 2026-11-25 with Python 3.14. pip install -e . installs the same packages without fixed versions.
+geopandas==1.2.0
+shapely==2.2.0
+pyogrio==0.13.0
+pyproj==3.8.0
+pandas==3.1.0
+numpy==2.5.4
+rasterio==1.5.2

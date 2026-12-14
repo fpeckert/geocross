@@ -1,0 +1,28 @@
+cff-version: 1.2.0
+message: "If you use this code, please cite the paper below."
+title: "geocross: geographical crosswalks between maps of the same territory"
+authors:
+  - family-names: Eckert
+    given-names: Fabian
+  - family-names: Gvirtz
+    given-names: Andrés
+  - family-names: Liang
+    given-names: Jack
+  - family-names: Peters
+    given-names: Michael
+repository-code: "https://github.com/fpeckert/geocross"
+license: MIT
+preferred-citation:
+  type: unpublished
+  title: "Constructing Geographical Crosswalks: Method and Application to US Counties since 1790"
+  authors:
+    - family-names: Eckert
+      given-names: Fabian
+    - family-names: Gvirtz
+      given-names: Andrés
+    - family-names: Liang
+      given-names: Jack
+    - family-names: Peters
+      given-names: Michael
+  year: 2026
+  url: "https://www.fpeckert.me/eglp"

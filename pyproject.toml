@@ -1,0 +1,19 @@
+[build-system]
+requires = ["setuptools>=77"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "geocross"
+version = "0.4.0"
+description = "Geographical crosswalks between maps of the same territory (Eckert, Gvirtz, Liang and Peters)"
+readme = "README.md"
+license = "MIT"
+license-files = ["LICENSE"]
+requires-python = ">=3.12"
+dependencies = ["geopandas>=1.0", "rasterio>=1.4"]
+
+[project.scripts]
+crosswalk = "geocross.cli:main"
+
+[tool.setuptools]
+packages = ["geocross"]
